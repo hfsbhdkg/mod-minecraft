@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+
+[[mods]]
+modId="pixelbreak"
+version="1.0.0"
+displayName="Pixel Break"
+authors="PixelBreak"
+description='''
+За каждый сломанный блок пиксельное разрешение экрана уменьшается, а пиксели становятся всё крупнее!
+Команды: /pixelreset, /pixelstep, /pixelset, /pixelmode, /pixelhud
+'''
+
+[[dependencies.pixelbreak]]
+    modId="forge"
+    mandatory=true
+    versionRange="[52,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pixelbreak]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
