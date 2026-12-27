@@ -1,0 +1,9 @@
+{
+  "lettersurvival.hud.next_round": "Следующая буква через: %sс",
+  "lettersurvival.hud.spinning": "Выбор буквы...",
+  "lettersurvival.hud.find_block": "Найди блок на букву!",
+  "lettersurvival.hud.vanished": "Блоки исчезли! Возврат: %sс",
+  "lettersurvival.hud.standing_ok": "✔ Под вами: %s",
+  "lettersurvival.hud.standing_bad": "✘ Под вами: %s",
+  "lettersurvival.hud.standing_air": "✘ Под вами воздух!"
+}
