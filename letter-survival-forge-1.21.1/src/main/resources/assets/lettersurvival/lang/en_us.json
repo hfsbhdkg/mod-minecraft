@@ -1,9 +1,0 @@
-{
-  "lettersurvival.hud.next_round": "Next letter in: %ss",
-  "lettersurvival.hud.spinning": "Rolling letter...",
-  "lettersurvival.hud.find_block": "Find a block starting with:",
-  "lettersurvival.hud.vanished": "Blocks vanished! Return: %ss",
-  "lettersurvival.hud.standing_ok": "✔ Standing on: %s",
-  "lettersurvival.hud.standing_bad": "✘ Standing on: %s",
-  "lettersurvival.hud.standing_air": "✘ Standing in air!"
-}
